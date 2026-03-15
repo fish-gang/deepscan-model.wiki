@@ -1,0 +1,1 @@
+This section documents how the GPU server is used in our bachelor thesis and how to access it.
