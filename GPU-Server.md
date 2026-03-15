@@ -2,8 +2,10 @@ This section documents how the GPU server is used in our bachelor thesis and how
 
 ## Hardware and Libraries
 
-- CUDA Toolkit 12.8
-- NVIDIA Driver 570
+- NVIDIA GeForce RTX 3090
+- NVIDIA-SMI 570.124.06
+- NVIDIA Driver 570.124.06
+- CUDA 12.8
 
 ## Access
 
