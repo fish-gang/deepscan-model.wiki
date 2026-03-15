@@ -10,9 +10,8 @@ This section documents how the GPU server is used in our bachelor thesis and how
 
 ## Access
 
-Hostname: `srv-app-t-013`
-
-User: `maiz`
-
+```
+Hostname: srv-app-t-013
+User: maiz
 Password: Ask Adrian
-
+```
